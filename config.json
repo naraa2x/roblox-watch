@@ -1,0 +1,8 @@
+{
+  "sorts": ["top-trending", "up-and-coming", "top-playing-now"],
+  "delete_watch_min_ccu": 5000,
+  "new_game_min_ccu": 3000,
+  "new_game_max_age_days": 30,
+  "forget_after_days": 60,
+  "studio_group_ids": []
+}

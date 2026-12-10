@@ -1,0 +1,31 @@
+name: Roblox Watch
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: roblox-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Surveiller Roblox
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python3 watch.py
+      - name: Sauvegarder la memoire du bot
+        run: |
+          git config user.name "roblox-watch"
+          git config user.email "roblox-watch@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || git commit -m "maj state"
+          git push

@@ -196,7 +196,7 @@
 "place": 88188124447968,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 143258
+"up": 143334
 },
 "10402038432": {
 "created": "2026-06-27T06:27:42.213Z",
@@ -207,7 +207,7 @@
 "place": 80532598263122,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 29726
+"up": 29817
 },
 "10422038064": {
 "created": "2026-06-30T15:10:02.188Z",
@@ -350,7 +350,7 @@
 "place": 133151378618377,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 141859
+"up": 141932
 },
 "10712893823": {
 "created": "2026-08-15T12:44:29.742Z",
@@ -368,7 +368,7 @@
 "creator": "Throwback Basketball V2",
 "first": "2026-12-28",
 "name": "Throwback Basketball",
-"peak": 6124,
+"peak": 7946,
 "place": 113576917046506,
 "seen": "2026-12-31",
 "sort": "Up-and-Coming",
@@ -402,7 +402,7 @@
 "creator": "WheelieLife Studios",
 "first": "2026-12-31",
 "name": "Wheelie Life [🎉]",
-"peak": 4447,
+"peak": 4564,
 "place": 109992173320296,
 "seen": "2026-12-31",
 "sort": "Top Trending",
@@ -494,7 +494,7 @@
 "place": 96140104494532,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 3838
+"up": 3856
 },
 "10766352755": {
 "created": "2026-09-13T18:42:01.986Z",
@@ -650,7 +650,7 @@
 "place": 99890824883215,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 85652
+"up": 85782
 },
 "10768534108": {
 "created": "2026-09-29T00:29:33.873Z",
@@ -716,7 +716,7 @@
 "place": 81688312343760,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 65725
+"up": 65798
 },
 "10769634720": {
 "created": "2026-10-06T16:22:56.122Z",
@@ -745,11 +745,11 @@
 "creator": "[ IRONCLAD ]",
 "first": "2026-12-29",
 "name": "IRONCLAD (Beta)",
-"peak": 8375,
+"peak": 8587,
 "place": 139232873660945,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 7516
+"up": 7567
 },
 "10769832216": {
 "created": "2026-10-08T06:21:25.966Z",
@@ -793,7 +793,7 @@
 "place": 134117451433332,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 77315
+"up": 77378
 },
 "10770020812": {
 "created": "2026-10-09T16:51:13.766Z",
@@ -804,7 +804,7 @@
 "place": 81184490179594,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 11052
+"up": 11139
 },
 "10770028830": {
 "created": "2026-10-09T17:50:38.372Z",
@@ -859,7 +859,7 @@
 "place": 79598072574330,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 5172
+"up": 5184
 },
 "10770526777": {
 "created": "2026-10-12T14:18:44.284Z",
@@ -877,7 +877,7 @@
 "creator": "MMM2 Dev",
 "first": "2026-12-31",
 "name": "[+4 WEEK] Monday Morning Misery 2",
-"peak": 5783,
+"peak": 6038,
 "place": 130841596136481,
 "seen": "2026-12-31",
 "sort": "Top Trending",
@@ -914,7 +914,7 @@
 "place": 106931373443671,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 108565
+"up": 108635
 },
 "10770755130": {
 "created": "2026-10-14T01:22:57.069Z",
@@ -980,7 +980,7 @@
 "place": 114102567832634,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 2656
+"up": 2727
 },
 "10771503653": {
 "created": "2026-10-17T14:19:24.778Z",
@@ -1046,7 +1046,7 @@
 "place": 114787762634746,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 16108
+"up": 16205
 },
 "10771803549": {
 "created": "2026-10-18T20:40:20.882Z",
@@ -1090,7 +1090,7 @@
 "place": 113191753203169,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 732012
+"up": 741324
 },
 "10772022099": {
 "created": "2026-10-20T04:01:31.636Z",
@@ -1101,7 +1101,7 @@
 "place": 86519624982492,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 3670
+"up": 3708
 },
 "10772066587": {
 "created": "2026-10-20T11:51:20.267Z",
@@ -1267,7 +1267,7 @@
 "place": 90511332275365,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 103054
+"up": 103557
 },
 "10772638048": {
 "created": "2026-10-23T23:29:01.47Z",
@@ -1318,7 +1318,7 @@
 "creator": "Ripper's Games",
 "first": "2026-12-10",
 "name": "[🎅] Build a Brick Set",
-"peak": 3647,
+"peak": 9948,
 "place": 83422584607573,
 "seen": "2026-12-13",
 "sort": "Top Trending",
@@ -1345,6 +1345,17 @@
 "seen": "2026-12-31",
 "sort": "Top Trending",
 "up": 41246
+},
+"10773000189": {
+"created": "2026-10-25T19:19:42.219Z",
+"creator": "Souviron",
+"first": "2027-01-01",
+"name": "THE WEIRD PILLOW FORT [Horror]",
+"peak": 4498,
+"place": 115055859891141,
+"seen": "2027-01-01",
+"sort": "Top Trending",
+"up": 2197
 },
 "10773025436": {
 "created": "2026-10-25T22:17:17.399Z",
@@ -1432,7 +1443,7 @@
 "place": 78884249003161,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 103029
+"up": 103107
 },
 "10773421099": {
 "created": "2026-10-28T01:04:54.258Z",
@@ -1531,7 +1542,7 @@
 "place": 101277003916102,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 285243
+"up": 285368
 },
 "10773700329": {
 "created": "2026-10-29T19:15:27.01Z",
@@ -1630,7 +1641,7 @@
 "place": 123104944483519,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 41536
+"up": 41618
 },
 "10773907070": {
 "created": "2026-10-31T00:31:58.935Z",
@@ -1707,7 +1718,7 @@
 "place": 107890611652175,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 39997
+"up": 40079
 },
 "10774189829": {
 "created": "2026-11-01T14:08:32.434Z",
@@ -1762,7 +1773,7 @@
 "place": 73334228007177,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 13073
+"up": 13096
 },
 "10774497765": {
 "created": "2026-11-03T12:31:32.126Z",
@@ -1828,7 +1839,7 @@
 "place": 136327539041712,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 3818
+"up": 3835
 },
 "10774640812": {
 "created": "2026-11-04T11:14:57.356Z",
@@ -1839,7 +1850,7 @@
 "place": 86133912102064,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 26987
+"up": 27040
 },
 "10774649708": {
 "created": "2026-11-04T12:34:04.761Z",
@@ -1850,7 +1861,7 @@
 "place": 86473586185495,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 514476
+"up": 514843
 },
 "10774725421": {
 "created": "2026-11-04T22:30:40.423Z",
@@ -1894,7 +1905,7 @@
 "place": 127888232241302,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 287448
+"up": 287599
 },
 "10774769300": {
 "created": "2026-11-05T07:08:16.537Z",
@@ -1912,11 +1923,11 @@
 "creator": "SSAMPPONG GAMES",
 "first": "2026-12-29",
 "name": "CAT HEIST [Horror] [BETA]",
-"peak": 19327,
+"peak": 20936,
 "place": 89701210885295,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 16906
+"up": 17204
 },
 "10774773675": {
 "created": "2026-11-05T08:13:33.523Z",
@@ -1949,7 +1960,7 @@
 "place": 109520242064017,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 105246
+"up": 105452
 },
 "10774795801": {
 "created": "2026-11-05T12:23:10.636Z",
@@ -2022,11 +2033,11 @@
 "creator": "HungAww",
 "first": "2026-12-27",
 "name": "Cave Diving Together",
-"peak": 10369,
+"peak": 11466,
 "place": 82285638315213,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 2654
+"up": 2697
 },
 "10774945867": {
 "created": "2026-11-06T12:52:49.925Z",
@@ -2110,7 +2121,7 @@
 "creator": "Jacata77",
 "first": "2026-12-10",
 "name": "BODYWORN [ALPHA]",
-"peak": 5186,
+"peak": 5224,
 "place": 98178886298485,
 "seen": "2026-12-11",
 "sort": "Top Trending",
@@ -2126,6 +2137,17 @@
 "seen": "2026-12-31",
 "sort": "Up-and-Coming",
 "up": 20096
+},
+"10775139954": {
+"created": "2026-11-07T13:04:19.647Z",
+"creator": "Crimsonback Studio",
+"first": "2027-01-01",
+"name": "[🤝] Run a Giant Sawmill 🌳",
+"peak": 12202,
+"place": 101765469309530,
+"seen": "2027-01-01",
+"sort": "Top Trending",
+"up": 5984
 },
 "10775160561": {
 "created": "2026-11-07T14:58:08.742Z",
@@ -2169,7 +2191,7 @@
 "place": 124079485347539,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 155094
+"up": 155386
 },
 "10775250107": {
 "created": "2026-11-08T00:09:25.82Z",
@@ -2368,7 +2390,7 @@
 "place": 128516664027669,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 139182
+"up": 139307
 },
 "10775718160": {
 "created": "2026-11-10T19:03:53.57Z",
@@ -2379,7 +2401,7 @@
 "place": 128426136564154,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 4608
+"up": 4639
 },
 "10775760200": {
 "announced": true,
@@ -2550,7 +2572,7 @@
 "place": 88201650867865,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 1703
+"up": 1716
 },
 "10776356450": {
 "created": "2026-11-13T13:59:57.968Z",
@@ -2596,7 +2618,7 @@
 "place": 80185241599008,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 4953
+"up": 4957
 },
 "10776408857": {
 "announced": true,
@@ -2620,7 +2642,7 @@
 "place": 107048881548426,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 147886
+"up": 148266
 },
 "10776424638": {
 "announced": true,
@@ -2750,7 +2772,7 @@
 "place": 134649509355224,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 298572
+"up": 298750
 },
 "10776693015": {
 "announced": true,
@@ -2797,7 +2819,7 @@
 "place": 86691468885276,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 1769
+"up": 1810
 },
 "10776754936": {
 "created": "2026-11-14T23:49:37.414Z",
@@ -2831,7 +2853,7 @@
 "place": 136494504728011,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 1841
+"up": 1853
 },
 "10776816185": {
 "announced": true,
@@ -2843,7 +2865,7 @@
 "place": 115862955981341,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 133767
+"up": 133850
 },
 "10776846103": {
 "created": "2026-11-15T09:11:53.152Z",
@@ -2956,11 +2978,11 @@
 "creator": "The Firm Studio",
 "first": "2026-12-31",
 "name": "The Firm ⚖️ [HR UPDATE]",
-"peak": 7601,
+"peak": 7670,
 "place": 133233950132692,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 5435
+"up": 5511
 },
 "10777067456": {
 "announced": true,
@@ -3065,7 +3087,7 @@
 "place": 94397424558090,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 11643
+"up": 11687
 },
 "10777256686": {
 "created": "2026-11-16T23:31:02.32Z",
@@ -3124,7 +3146,7 @@
 "place": 78203199643918,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 109936
+"up": 110056
 },
 "10777317895": {
 "created": "2026-11-17T09:41:32.976Z",
@@ -3430,7 +3452,7 @@
 "place": 107559353879320,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 5409
+"up": 5435
 },
 "10777723589": {
 "announced": true,
@@ -3465,7 +3487,7 @@
 "place": 88071281611576,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 5074
+"up": 5093
 },
 "10777878094": {
 "announced": true,
@@ -3535,7 +3557,7 @@
 "place": 87128315317117,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 1529
+"up": 1535
 },
 "10777966915": {
 "announced": true,
@@ -3606,7 +3628,7 @@
 "place": 85908534123135,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 21251
+"up": 21302
 },
 "10778138914": {
 "announced": true,
@@ -3749,7 +3771,7 @@
 "place": 96076027606024,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 24219
+"up": 24271
 },
 "10778296594": {
 "announced": true,
@@ -4063,11 +4085,11 @@
 "creator": "Elfboom20",
 "first": "2027-01-01",
 "name": "Hues and Cues[🎆New years]",
-"peak": 5154,
+"peak": 5880,
 "place": 88463668692746,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 383
+"up": 388
 },
 "10778750266": {
 "announced": true,
@@ -4111,11 +4133,11 @@
 "creator": "2bpasha",
 "first": "2026-12-29",
 "name": "🏓Real Table Tennis [S1]",
-"peak": 3026,
+"peak": 3215,
 "place": 98104790311419,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 2135
+"up": 2148
 },
 "10778858352": {
 "announced": true,
@@ -4234,7 +4256,7 @@
 "place": 117141287453995,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 19798
+"up": 19867
 },
 "10778951107": {
 "announced": true,
@@ -4317,7 +4339,7 @@
 "place": 137507173301352,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 30777
+"up": 30993
 },
 "10779150520": {
 "announced": true,
@@ -4360,12 +4382,12 @@
 "created": "2026-11-26T15:44:42.793Z",
 "creator": "L3vi Studio's",
 "first": "2026-12-26",
-"name": "[1 DAY] Anime Draft & Fight",
-"peak": 2958,
+"name": "[UPD 3] Anime Draft & Fight",
+"peak": 3111,
 "place": 101141008933564,
-"seen": "2026-12-28",
-"sort": "Up-and-Coming",
-"up": 758
+"seen": "2027-01-01",
+"sort": "Top Trending",
+"up": 1904
 },
 "10779190197": {
 "created": "2026-11-26T16:44:41.646Z",
@@ -4395,11 +4417,11 @@
 "creator": "That's that kind of misery",
 "first": "2026-12-19",
 "name": "FNF Forever",
-"peak": 17717,
+"peak": 17980,
 "place": 130244006555481,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 22064
+"up": 22248
 },
 "10779260536": {
 "announced": true,
@@ -4435,7 +4457,7 @@
 "place": 136461034864876,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 13704
+"up": 13728
 },
 "10779278931": {
 "announced": true,
@@ -4492,7 +4514,7 @@
 "place": 96837773284928,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 3807
+"up": 3846
 },
 "10779430610": {
 "created": "2026-11-27T23:13:58.848Z",
@@ -4515,7 +4537,7 @@
 "place": 115294138309655,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 66085
+"up": 66431
 },
 "10779445405": {
 "announced": true,
@@ -4538,7 +4560,7 @@
 "place": 114183113258713,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 7816
+"up": 7833
 },
 "10779490665": {
 "created": "2026-11-28T06:17:31.227Z",
@@ -4549,7 +4571,7 @@
 "place": 74102227094730,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 6405
+"up": 6466
 },
 "10779495673": {
 "announced": true,
@@ -4573,7 +4595,7 @@
 "place": 79136950459012,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 2073
+"up": 2084
 },
 "10779609311": {
 "announced": true,
@@ -4609,7 +4631,7 @@
 "place": 115705328300641,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 41737
+"up": 41816
 },
 "10779620713": {
 "created": "2026-11-28T19:24:46.719Z",
@@ -4692,7 +4714,7 @@
 "place": 120936826455871,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 7704
+"up": 7744
 },
 "10779741483": {
 "announced": true,
@@ -4740,7 +4762,7 @@
 "place": 139630962641651,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 14061
+"up": 14165
 },
 "10779857170": {
 "announced": true,
@@ -4760,11 +4782,11 @@
 "creator": "Thrift Alchemy",
 "first": "2026-12-17",
 "name": "Thrift Off!",
-"peak": 212981,
+"peak": 220863,
 "place": 111608858745844,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 116719
+"up": 117346
 },
 "10779869707": {
 "announced": true,
@@ -4842,7 +4864,7 @@
 "creator": "Seed: Productions",
 "first": "2026-12-31",
 "name": "[CHRISTMAS] Path to Jianghu ",
-"peak": 929,
+"peak": 945,
 "place": 111799966844628,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
@@ -4907,7 +4929,6 @@
 "10780024537": {
 "created": "2026-11-30T15:26:03.638Z",
 "creator": "[IS] Insomnia Studios",
-"deleted": "2026-12-30",
 "first": "2026-12-23",
 "name": "[⚔️BACK!] Unstable SMP FFA",
 "peak": 1812,
@@ -4961,7 +4982,7 @@
 "place": 83267598392288,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 35199
+"up": 35247
 },
 "10780108863": {
 "announced": true,
@@ -5018,7 +5039,7 @@
 "place": 92392444713742,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 9782
+"up": 9816
 },
 "10780214258": {
 "announced": true,
@@ -5050,11 +5071,11 @@
 "creator": "BIG FRIDGE",
 "first": "2026-12-20",
 "name": "Lucy Says! [HORROR]",
-"peak": 44886,
+"peak": 45519,
 "place": 87939973969989,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 9059
+"up": 9097
 },
 "10780237328": {
 "announced": true,
@@ -5078,7 +5099,7 @@
 "place": 83949585701274,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 9463
+"up": 9494
 },
 "10780255882": {
 "announced": true,
@@ -5113,7 +5134,7 @@
 "place": 94916318916766,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 18295
+"up": 18354
 },
 "10780320827": {
 "announced": true,
@@ -5137,7 +5158,7 @@
 "place": 119411665146303,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 74894
+"up": 75188
 },
 "10780452135": {
 "announced": true,
@@ -5173,7 +5194,7 @@
 "place": 72898307519806,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 20306
+"up": 20423
 },
 "10780508582": {
 "created": "2026-12-02T16:39:35.626Z",
@@ -5184,7 +5205,7 @@
 "place": 91763008388769,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 1489
+"up": 1492
 },
 "10780509454": {
 "created": "2026-12-02T16:44:57.934Z",
@@ -5243,7 +5264,7 @@
 "place": 70421790868070,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 17551
+"up": 17650
 },
 "10780549691": {
 "announced": true,
@@ -5267,7 +5288,7 @@
 "place": 95157313540507,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 27736
+"up": 27869
 },
 "10780639126": {
 "announced": true,
@@ -5291,7 +5312,7 @@
 "place": 92893925770715,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 2329
+"up": 2358
 },
 "10780711325": {
 "announced": true,
@@ -5353,7 +5374,7 @@
 "place": 102393510184784,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 6331
+"up": 6347
 },
 "10780756298": {
 "announced": true,
@@ -5377,7 +5398,7 @@
 "place": 87496614446113,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 4094
+"up": 4118
 },
 "10780876839": {
 "announced": true,
@@ -5385,11 +5406,11 @@
 "creator": "Slimeyy Studio",
 "first": "2027-01-01",
 "name": "Musician Simulator 🎶 [UPD]",
-"peak": 3315,
+"peak": 3449,
 "place": 89707046000363,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 981
+"up": 1017
 },
 "10780884495": {
 "announced": true,
@@ -5413,7 +5434,7 @@
 "place": 91498095333844,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 34816
+"up": 34967
 },
 "10781006055": {
 "announced": true,
@@ -5437,7 +5458,7 @@
 "place": 73098049825480,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 11462
+"up": 11488
 },
 "10781028530": {
 "announced": true,
@@ -5485,7 +5506,7 @@
 "place": 91379343125946,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 3755
+"up": 3782
 },
 "10781138272": {
 "announced": true,
@@ -5602,7 +5623,7 @@
 "place": 110301899020581,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 8748
+"up": 8892
 },
 "10781620822": {
 "created": "2026-12-05T23:17:07.242Z",
@@ -5636,7 +5657,7 @@
 "place": 120047286655342,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 993
+"up": 998
 },
 "10781798986": {
 "announced": true,
@@ -5668,11 +5689,11 @@
 "creator": "Sime Interactive",
 "first": "2026-12-19",
 "name": "THE BLEAK",
-"peak": 100892,
+"peak": 103771,
 "place": 127962920034579,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 127333
+"up": 127797
 },
 "10781916530": {
 "announced": true,
@@ -5755,7 +5776,7 @@
 "place": 104370151533815,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 3917
+"up": 3937
 },
 "10782065683": {
 "announced": true,
@@ -5779,7 +5800,7 @@
 "place": 122758666247525,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 5801
+"up": 5825
 },
 "10782102213": {
 "announced": true,
@@ -5791,7 +5812,7 @@
 "place": 129226068685722,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 3029
+"up": 3048
 },
 "10782171301": {
 "created": "2026-12-07T19:05:34.824Z",
@@ -5849,7 +5870,7 @@
 "place": 134596294455760,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 3546
+"up": 3604
 },
 "10782271929": {
 "announced": true,
@@ -5861,7 +5882,7 @@
 "place": 136552669312905,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 42560
+"up": 42740
 },
 "10782286874": {
 "created": "2026-12-08T04:28:53.908Z",
@@ -5915,11 +5936,11 @@
 "creator": "Second Spoon",
 "first": "2026-12-31",
 "name": "[CHAPTERS 6 & 7!] Eat Tiramisu!",
-"peak": 15008,
+"peak": 15520,
 "place": 123977685808949,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 2663
+"up": 2695
 },
 "10782377923": {
 "announced": true,
@@ -6014,7 +6035,7 @@
 "place": 130940610813861,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 9530
+"up": 9613
 },
 "10782961749": {
 "announced": true,
@@ -6022,11 +6043,11 @@
 "creator": "BoosterSeatzz Games",
 "first": "2027-01-01",
 "name": "Slice The World",
-"peak": 5475,
+"peak": 5713,
 "place": 134674558852557,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 1892
+"up": 1967
 },
 "10782974724": {
 "created": "2026-12-09T14:11:54.567Z",
@@ -6049,7 +6070,7 @@
 "place": 91145445032382,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 3071
+"up": 3122
 },
 "10783202440": {
 "announced": true,
@@ -6097,7 +6118,7 @@
 "place": 81600741421308,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 1322
+"up": 1329
 },
 "10783713927": {
 "announced": true,
@@ -6109,7 +6130,7 @@
 "place": 133062995422672,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 19320
+"up": 19500
 },
 "10783732395": {
 "created": "2026-12-10T07:47:17.695Z",
@@ -6120,7 +6141,7 @@
 "place": 116753450006389,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 1729
+"up": 1745
 },
 "10783752327": {
 "announced": true,
@@ -6144,7 +6165,7 @@
 "place": 140112916084750,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 23962
+"up": 24075
 },
 "10784453814": {
 "announced": true,
@@ -6156,7 +6177,7 @@
 "place": 98454842475541,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 40095
+"up": 40261
 },
 "10784471544": {
 "announced": true,
@@ -6180,7 +6201,7 @@
 "place": 97777940899593,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 4374
+"up": 4418
 },
 "10784637877": {
 "announced": true,
@@ -6192,7 +6213,7 @@
 "place": 120461142455964,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 3365
+"up": 3381
 },
 "10784768913": {
 "announced": true,
@@ -6204,14 +6225,14 @@
 "place": 92401274388677,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 3970
+"up": 3996
 },
 "10784820087": {
 "created": "2026-12-11T18:44:06.236Z",
 "creator": "I'm CEO",
 "first": "2026-12-30",
 "name": "WorldGuessr",
-"peak": 1314,
+"peak": 1440,
 "place": 132879348597975,
 "seen": "2026-12-30",
 "sort": "Up-and-Coming",
@@ -6298,7 +6319,7 @@
 "place": 92032458835785,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 4543
+"up": 4561
 },
 "10785768298": {
 "announced": true,
@@ -6322,7 +6343,7 @@
 "place": 94630599769845,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 2394
+"up": 2410
 },
 "10785800116": {
 "created": "2026-12-12T14:47:27.694Z",
@@ -6342,11 +6363,11 @@
 "creator": "QualifiedGames",
 "first": "2026-12-27",
 "name": "One Armed Drivers [ALPHA]",
-"peak": 52136,
+"peak": 52321,
 "place": 118491569200856,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 48022
+"up": 48621
 },
 "10786038008": {
 "announced": true,
@@ -6370,18 +6391,18 @@
 "place": 96418249352998,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 2081
+"up": 2105
 },
 "10786086295": {
 "created": "2026-12-12T19:39:37.2Z",
 "creator": "zrbxn",
 "first": "2027-01-01",
 "name": "Sorority Empire [🎆UPD] ",
-"peak": 1188,
+"peak": 1376,
 "place": 112501649990614,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 1221
+"up": 1228
 },
 "10786125238": {
 "announced": true,
@@ -6405,7 +6426,7 @@
 "place": 100004149878976,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 6092
+"up": 6118
 },
 "10786669735": {
 "announced": true,
@@ -6417,7 +6438,7 @@
 "place": 73632514185270,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 21062
+"up": 21156
 },
 "10786709786": {
 "announced": true,
@@ -6437,11 +6458,11 @@
 "creator": "Ragdoll School Game",
 "first": "2027-01-01",
 "name": "Ragdoll School",
-"peak": 5375,
+"peak": 5676,
 "place": 127580875268925,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 9983
+"up": 10041
 },
 "10786734674": {
 "announced": true,
@@ -6465,7 +6486,7 @@
 "place": 126076748899817,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 42090
+"up": 42212
 },
 "10786821804": {
 "announced": true,
@@ -6477,7 +6498,7 @@
 "place": 123731982401408,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 22463
+"up": 22608
 },
 "10786827103": {
 "created": "2026-12-13T15:01:15.188Z",
@@ -6500,7 +6521,7 @@
 "place": 98440368952605,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 24408
+"up": 24767
 },
 "10786979662": {
 "announced": true,
@@ -6538,7 +6559,7 @@
 "place": 140358251544069,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 54839
+"up": 55034
 },
 "10787394840": {
 "announced": true,
@@ -6550,7 +6571,7 @@
 "place": 133967258170017,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 9664
+"up": 9832
 },
 "10787400693": {
 "created": "2026-12-14T04:09:06.101Z",
@@ -6592,12 +6613,12 @@
 "created": "2026-12-14T16:08:39.106Z",
 "creator": "is that boin?",
 "first": "2026-12-22",
-"name": "[SLIME✂️] Cut To Fit ",
+"name": "[UPDATE 2 IN 24H] Cut To Fit",
 "peak": 31204,
 "place": 110419815124197,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 18015
+"up": 18030
 },
 "10787579511": {
 "announced": true,
@@ -6609,7 +6630,7 @@
 "place": 118806259653756,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 16634
+"up": 16886
 },
 "10787596341": {
 "announced": true,
@@ -6633,7 +6654,7 @@
 "place": 93424865142343,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 123710
+"up": 124785
 },
 "10787667405": {
 "announced": true,
@@ -6645,7 +6666,7 @@
 "place": 132335197074703,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 74167
+"up": 74385
 },
 "10787791819": {
 "announced": true,
@@ -6657,7 +6678,7 @@
 "place": 71707180094495,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 7737
+"up": 7818
 },
 "10787930658": {
 "announced": true,
@@ -6669,7 +6690,7 @@
 "place": 77311157371559,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 4097
+"up": 4111
 },
 "10787987220": {
 "announced": true,
@@ -6681,7 +6702,7 @@
 "place": 77232387362321,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 17127
+"up": 17235
 },
 "10788077468": {
 "announced": true,
@@ -6693,7 +6714,7 @@
 "place": 101258063161533,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 126235
+"up": 127081
 },
 "10788129493": {
 "announced": true,
@@ -6701,11 +6722,11 @@
 "creator": "and hide from mom",
 "first": "2027-01-01",
 "name": "🤫 Build a Secret Room!",
-"peak": 25216,
+"peak": 26087,
 "place": 103008490973900,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 1154
+"up": 1186
 },
 "10788169084": {
 "announced": true,
@@ -6717,7 +6738,7 @@
 "place": 133221327131447,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 2851
+"up": 2898
 },
 "10788230138": {
 "announced": true,
@@ -6729,7 +6750,7 @@
 "place": 87342066586813,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 5981
+"up": 6059
 },
 "10788243776": {
 "announced": true,
@@ -6741,7 +6762,7 @@
 "place": 102291117796535,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 1292
+"up": 1314
 },
 "10788632072": {
 "announced": true,
@@ -6765,7 +6786,7 @@
 "place": 84695591591923,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 16126
+"up": 16224
 },
 "10788786659": {
 "announced": true,
@@ -6789,7 +6810,7 @@
 "place": 70953116817222,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 937
+"up": 959
 },
 "10788809491": {
 "announced": true,
@@ -6801,7 +6822,7 @@
 "place": 124002194384692,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 17515
+"up": 17562
 },
 "10788853972": {
 "announced": true,
@@ -6837,18 +6858,18 @@
 "place": 113850587804208,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 1252
+"up": 1267
 },
 "10788940147": {
 "created": "2026-12-16T22:17:55.105Z",
 "creator": "Rokky Studios",
 "first": "2026-12-31",
 "name": "The Gamemaker [BETA]",
-"peak": 1219,
+"peak": 1251,
 "place": 125374348538363,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 672
+"up": 683
 },
 "10789188892": {
 "announced": true,
@@ -6860,18 +6881,18 @@
 "place": 116748614576884,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 13092
+"up": 13342
 },
 "10789244304": {
 "created": "2026-12-17T08:43:58.195Z",
 "creator": "KamoFam",
 "first": "2027-01-01",
 "name": "Hold Still (Update 1.0)",
-"peak": 1540,
+"peak": 1652,
 "place": 106264880833866,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 764
+"up": 773
 },
 "10789327391": {
 "announced": true,
@@ -6891,11 +6912,11 @@
 "creator": "SarAyn Studio",
 "first": "2026-12-31",
 "name": "Mix Match 🎨",
-"peak": 19769,
+"peak": 20804,
 "place": 112145541057712,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 1810
+"up": 1838
 },
 "10789775542": {
 "announced": true,
@@ -6903,11 +6924,11 @@
 "creator": "R/ Game’s",
 "first": "2026-12-30",
 "name": "TOMFOOLERY [RELEASE]",
-"peak": 16147,
+"peak": 17192,
 "place": 128235119147614,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 4374
+"up": 4448
 },
 "10789909393": {
 "announced": true,
@@ -6943,7 +6964,7 @@
 "place": 75607901520618,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 5096
+"up": 5167
 },
 "10790049527": {
 "announced": true,
@@ -6955,7 +6976,7 @@
 "place": 72035145778779,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 5376
+"up": 5397
 },
 "10790173364": {
 "announced": true,
@@ -6967,7 +6988,7 @@
 "place": 104802145599257,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 1641
+"up": 1657
 },
 "10790223705": {
 "created": "2026-12-19T00:29:17.347Z",
@@ -6990,7 +7011,7 @@
 "place": 109198498098714,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 9854
+"up": 9951
 },
 "10790340761": {
 "announced": true,
@@ -7002,7 +7023,7 @@
 "place": 94210758541141,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 1189
+"up": 1289
 },
 "10790421190": {
 "created": "2026-12-19T04:30:17.986Z",
@@ -7036,7 +7057,7 @@
 "place": 96934753206987,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 2084
+"up": 2158
 },
 "10790581048": {
 "announced": true,
@@ -7048,7 +7069,7 @@
 "place": 117679494832694,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 3472
+"up": 3498
 },
 "10790643149": {
 "announced": true,
@@ -7071,7 +7092,7 @@
 "place": 102994922696310,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 1621
+"up": 1647
 },
 "10791333032": {
 "announced": true,
@@ -7083,7 +7104,7 @@
 "place": 127982013565235,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 2309
+"up": 2326
 },
 "10791341545": {
 "announced": true,
@@ -7095,7 +7116,7 @@
 "place": 103768140718781,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 52472
+"up": 53019
 },
 "10791474046": {
 "announced": true,
@@ -7107,7 +7128,7 @@
 "place": 117954458043621,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 32877
+"up": 33322
 },
 "10791475179": {
 "announced": true,
@@ -7115,11 +7136,11 @@
 "creator": "United Standard",
 "first": "2026-12-30",
 "name": "Draw Your Bodyguard",
-"peak": 31401,
+"peak": 32163,
 "place": 76062306154537,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 6231
+"up": 6417
 },
 "10791501301": {
 "created": "2026-12-20T16:48:41.042Z",
@@ -7142,7 +7163,7 @@
 "place": 117667726388465,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 2181
+"up": 2300
 },
 "10792445103": {
 "announced": true,
@@ -7150,11 +7171,11 @@
 "creator": "Folklore Stories Studio",
 "first": "2026-12-30",
 "name": "Don't Trust The Whistle [HORROR]",
-"peak": 4829,
+"peak": 5487,
 "place": 80632988558634,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 1442
+"up": 1458
 },
 "10792487277": {
 "announced": true,
@@ -7162,11 +7183,11 @@
 "creator": "glonklord",
 "first": "2026-12-30",
 "name": "🎆 T-DAY 🎆",
-"peak": 6117,
+"peak": 7359,
 "place": 108086962913941,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 3510
+"up": 3620
 },
 "10792666023": {
 "announced": true,
@@ -7186,11 +7207,11 @@
 "creator": "Blending In",
 "first": "2026-12-29",
 "name": "Match His Tempo 🎷",
-"peak": 12039,
+"peak": 13324,
 "place": 111601589237975,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 5984
+"up": 6102
 },
 "10792977295": {
 "announced": true,
@@ -7202,7 +7223,7 @@
 "place": 98313927058465,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 2560
+"up": 2638
 },
 "10793105568": {
 "announced": true,
@@ -7213,8 +7234,8 @@
 "peak": 3282,
 "place": 109528086955671,
 "seen": "2027-01-01",
-"sort": "Up-and-Coming",
-"up": 1170
+"sort": "Top Trending",
+"up": 1211
 },
 "10793117946": {
 "announced": true,
@@ -7222,23 +7243,23 @@
 "creator": "nonlethal studios",
 "first": "2026-12-31",
 "name": "[💇‍♀️] Salon Empire!",
-"peak": 32118,
+"peak": 33018,
 "place": 118817051223627,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 12378
+"up": 13140
 },
 "10793263214": {
 "announced": true,
 "created": "2026-12-23T06:51:07.259Z",
 "creator": "Tyler et Friends",
 "first": "2026-12-29",
-"name": "El Silbón's Mansion [UPDATE 5.3]",
-"peak": 6484,
+"name": "El Silbón's Mansion [FLOOR 2]",
+"peak": 7946,
 "place": 113452431516834,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 2357
+"up": 2403
 },
 "10793489727": {
 "announced": true,
@@ -7246,11 +7267,11 @@
 "creator": "glossizzie",
 "first": "2026-12-31",
 "name": "Nail Studio Royale  💅",
-"peak": 6556,
+"peak": 6937,
 "place": 134945532984403,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 1422
+"up": 1432
 },
 "10796925237": {
 "announced": true,
@@ -7262,18 +7283,19 @@
 "place": 84650946492008,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 3568
+"up": 3583
 },
 "10797378907": {
+"announced": true,
 "created": "2026-12-30T10:20:05.461Z",
 "creator": "ZapStormySilver37",
 "first": "2027-01-01",
 "name": "[NOW!] PRESTIGE BASKETBALL",
-"peak": 2579,
+"peak": 3124,
 "place": 91259051200849,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 1013
+"up": 1030
 },
 "1157126388": {
 "created": "2019-05-21T19:21:49.78Z",
@@ -7306,7 +7328,7 @@
 "place": 3351674303,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 2621068
+"up": 2621138
 },
 "1278035280": {
 "created": "2019-08-15T21:39:42.407Z",
@@ -7394,7 +7416,7 @@
 "place": 4924922222,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 8947199
+"up": 8947407
 },
 "1709917610": {
 "created": "2020-05-02T02:57:08.217Z",
@@ -7427,7 +7449,7 @@
 "place": 5233782396,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 1451699
+"up": 1451712
 },
 "184199275": {
 "created": "2018-09-12T00:25:49.94Z",
@@ -7515,7 +7537,7 @@
 "place": 6872265039,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 2513489
+"up": 2513508
 },
 "2640407187": {
 "created": "2021-06-05T01:58:08.84Z",
@@ -7548,7 +7570,7 @@
 "place": 6961824067,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 1002396
+"up": 1002431
 },
 "2711375305": {
 "created": "2021-07-03T18:17:43.59Z",
@@ -7559,7 +7581,7 @@
 "place": 7041939546,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 3208700
+"up": 3208810
 },
 "2729513759": {
 "created": "2021-07-10T15:16:39.83Z",
@@ -7592,7 +7614,7 @@
 "place": 7554888362,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 1682484
+"up": 1682594
 },
 "2992873140": {
 "created": "2021-10-11T16:28:50.847Z",
@@ -7614,7 +7636,7 @@
 "place": 8304191830,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 786826
+"up": 786827
 },
 "3240075297": {
 "created": "2022-01-07T23:54:58.843Z",
@@ -7625,7 +7647,7 @@
 "place": 8481844229,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 1188588
+"up": 1188609
 },
 "3256689155": {
 "created": "2022-01-14T11:14:47.327Z",
@@ -7647,7 +7669,7 @@
 "place": 8712817601,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 423432
+"up": 423443
 },
 "3317771874": {
 "created": "2022-02-05T13:30:02.357Z",
@@ -7702,7 +7724,7 @@
 "place": 9391468976,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 2835978
+"up": 2836093
 },
 "3541611379": {
 "created": "2022-04-30T06:57:56.987Z",
@@ -7735,7 +7757,7 @@
 "place": 9872472334,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 3383039
+"up": 3383117
 },
 "371263894": {
 "created": "2017-06-28T12:52:29.43Z",
@@ -7757,7 +7779,7 @@
 "place": 893973440,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 2865220
+"up": 2865258
 },
 "3730079862": {
 "created": "2022-07-09T09:48:52.13Z",
@@ -7779,7 +7801,7 @@
 "place": 10449761463,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 5451256
+"up": 5451319
 },
 "3808223175": {
 "created": "2022-08-02T10:32:02.04Z",
@@ -7955,7 +7977,7 @@
 "place": 13775256536,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 1527962
+"up": 1528022
 },
 "4791585001": {
 "created": "2023-06-21T03:10:32.903Z",
@@ -7977,7 +7999,7 @@
 "place": 13967668166,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 999569
+"up": 999609
 },
 "4949420752": {
 "created": "2023-08-04T18:34:38.06Z",
@@ -7999,7 +8021,7 @@
 "place": 14683282032,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 12913
+"up": 12971
 },
 "5203828273": {
 "created": "2023-10-18T09:11:36.563Z",
@@ -8043,7 +8065,7 @@
 "place": 15269951959,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 519523
+"up": 519550
 },
 "5329077236": {
 "created": "2023-11-24T09:36:51.007Z",
@@ -8065,7 +8087,7 @@
 "place": 15532962292,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 1474754
+"up": 1474766
 },
 "5569032992": {
 "created": "2024-01-26T03:52:09.063Z",
@@ -8076,7 +8098,7 @@
 "place": 16116270224,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 1949463
+"up": 1949540
 },
 "5595353122": {
 "created": "2024-02-02T04:01:23.877Z",
@@ -8109,7 +8131,7 @@
 "place": 16732694052,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 3268664
+"up": 3268796
 },
 "5753515186": {
 "created": "2024-03-14T13:07:35.93Z",
@@ -8160,7 +8182,7 @@
 "creator": "FOUR BLUES",
 "first": "2026-12-26",
 "name": "Four Blues",
-"peak": 5173,
+"peak": 5265,
 "place": 17288077662,
 "seen": "2027-01-01",
 "sort": "Top Trending",
@@ -8197,7 +8219,7 @@
 "place": 1537690962,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 3119641
+"up": 3119753
 },
 "6022371481": {
 "created": "2024-05-23T21:22:16.863Z",
@@ -8274,7 +8296,7 @@
 "place": 18687417158,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 2462265
+"up": 2462290
 },
 "648454481": {
 "created": "2018-05-06T21:26:37.793Z",
@@ -8285,7 +8307,7 @@
 "place": 1730877806,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 1081599
+"up": 1081609
 },
 "6504986360": {
 "created": "2024-09-02T20:33:13.033Z",
@@ -8329,7 +8351,7 @@
 "place": 84239731451245,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 26326
+"up": 26427
 },
 "6635513269": {
 "created": "2024-10-05T01:49:00.98Z",
@@ -8351,7 +8373,7 @@
 "place": 142823291,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 11152105
+"up": 11152348
 },
 "6701277882": {
 "created": "2024-10-21T00:25:27.823Z",
@@ -8362,7 +8384,7 @@
 "place": 121864768012064,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 1356912
+"up": 1356913
 },
 "6739698191": {
 "created": "2024-10-31T00:18:08.683Z",
@@ -8373,7 +8395,7 @@
 "place": 93978595733734,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 894648
+"up": 894689
 },
 "6765805766": {
 "created": "2024-11-06T14:19:35.68Z",
@@ -8391,11 +8413,11 @@
 "creator": "GameOver Productions.",
 "first": "2026-12-10",
 "name": "[ADOPT A BABY! 👶] Dubai 🏡 RP ",
-"peak": 43306,
+"peak": 43643,
 "place": 122485613019196,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 145437
+"up": 145471
 },
 "6931042565": {
 "created": "2024-12-17T02:31:13.453Z",
@@ -8406,7 +8428,7 @@
 "place": 73956553001240,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 2726313
+"up": 2726406
 },
 "6945584306": {
 "created": "2024-12-20T13:35:18.56Z",
@@ -8439,7 +8461,7 @@
 "place": 116495829188952,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 3396104
+"up": 3396121
 },
 "7028566528": {
 "created": "2025-01-03T14:36:41.333Z",
@@ -8461,7 +8483,7 @@
 "place": 1962086868,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 4438416
+"up": 4438448
 },
 "7084172542": {
 "created": "2025-01-14T00:26:31.847Z",
@@ -8523,7 +8545,7 @@
 "creator": "TheSoldierStrika",
 "first": "2026-12-18",
 "name": "The Elevator Experiment",
-"peak": 3171,
+"peak": 3347,
 "place": 110496171603090,
 "seen": "2026-12-24",
 "sort": "Top Trending",
@@ -8538,7 +8560,7 @@
 "place": 79546208627805,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 5715809
+"up": 5715993
 },
 "7344582593": {
 "created": "2025-03-08T02:47:22.2Z",
@@ -8593,7 +8615,7 @@
 "place": 133410800847665,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 403774
+"up": 403790
 },
 "7529591378": {
 "created": "2025-04-12T21:12:12.84Z",
@@ -8604,7 +8626,7 @@
 "place": 80681221431821,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 204599
+"up": 204654
 },
 "7554119808": {
 "created": "2025-04-17T15:46:01.82Z",
@@ -8615,7 +8637,7 @@
 "place": 75387700043737,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 210250
+"up": 210284
 },
 "7628118889": {
 "created": "2025-05-01T18:47:11.23Z",
@@ -8714,7 +8736,7 @@
 "place": 117957332897543,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 112876
+"up": 112960
 },
 "8172250815": {
 "created": "2025-07-16T04:31:07.637Z",
@@ -8857,7 +8879,7 @@
 "place": 92696620593560,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 6287
+"up": 6326
 },
 "9294074907": {
 "created": "2025-12-04T00:44:19.27Z",
@@ -8868,7 +8890,7 @@
 "place": 90568084448279,
 "seen": "2027-01-01",
 "sort": "Top Playing Now",
-"up": 273099
+"up": 273139
 },
 "9297902951": {
 "created": "2025-12-04T18:44:54.747Z",
@@ -8978,7 +9000,7 @@
 "place": 131265944306448,
 "seen": "2027-01-01",
 "sort": "Up-and-Coming",
-"up": 57027
+"up": 57053
 },
 "9936837729": {
 "created": "2026-03-25T04:05:12.307Z",
@@ -9000,7 +9022,7 @@
 "place": 2753915549,
 "seen": "2027-01-01",
 "sort": "Top Trending",
-"up": 13148960
+"up": 13149351
 },
 "9950184599": {
 "created": "2026-03-28T01:56:33.778Z",
